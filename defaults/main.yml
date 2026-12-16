@@ -1,0 +1,6 @@
+---
+vector_version: "0.62.0"
+vector_arch: amd64
+vector_config_dir: /etc/vector
+vector_config_path: "{{ vector_config_dir }}/vector.yaml"
+vector_log_interval: 5

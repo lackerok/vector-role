@@ -1,0 +1,13 @@
+sources:
+  demo_logs:
+    type: demo_logs
+    format: syslog
+    interval: {{ vector_log_interval }}
+
+sinks:
+  console:
+    type: console
+    inputs:
+      - demo_logs
+    encoding:
+      codec: json
